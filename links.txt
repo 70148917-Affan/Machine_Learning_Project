@@ -1,0 +1,15 @@
+
+Dataset Name: Fake and Real News Dataset (ISOT)
+
+Dataset Download Link:
+https://www.kaggle.com/datasets/clmentbisaillon/fake-and-real-news-dataset
+
+Dataset Source:
+Kaggle
+
+Files Used:
+Fake.csv
+True.csv
+
+Here is the link of video presentation:
+https://drive.google.com/file/d/1dUo0-KKD2xnhCayxImRLfIkejX1W0DrI/view?usp=drivesdk
